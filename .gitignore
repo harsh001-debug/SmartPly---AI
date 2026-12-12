@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.db*
+models/*.pkl
+models/*.json
+*.log
+*.tmp
+.env
