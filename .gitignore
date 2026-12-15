@@ -10,3 +10,7 @@ models/*.json
 *.log
 *.tmp
 .env
+
+# Local demo screenshots and study notebook
+/docs/*.png
+/notebooks/ML_Walkthrough.ipynb

@@ -2,7 +2,7 @@
 
 A Streamlit dashboard for classifying machine failure risk from six operating inputs. It displays alerts, compares models and saves predictions in SQLite.
 
-[Dashboard preview](docs/overview.png) · [Prediction form](docs/prediction.png) · [Model performance](docs/performance.png) · [Jupyter walkthrough](notebooks/ML_Walkthrough.ipynb)
+[Open the live dashboard](https://smartply---ai-styunvxmhg7gnmxpfcp8np.streamlit.app/)
 
 ## Quick start
 
