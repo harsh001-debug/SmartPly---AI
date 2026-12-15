@@ -1,0 +1,3 @@
+# The saved report verifies the exact training CSV and model bytes.
+data/ai4i2020.csv -text
+models/best_model.pkl binary

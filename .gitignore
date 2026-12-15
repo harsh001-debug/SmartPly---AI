@@ -5,6 +5,8 @@ __pycache__/
 *.db*
 models/*.pkl
 models/*.json
+!models/best_model.pkl
+!models/metrics.json
 *.log
 *.tmp
 .env

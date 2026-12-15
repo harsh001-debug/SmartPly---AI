@@ -13,8 +13,9 @@ Use PowerShell in the project folder with Python 3.13.
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe train_model.py
 ```
+
+The repository includes the trained model and evaluation report. No training is required on first launch.
 
 **Start the dashboard**
 
